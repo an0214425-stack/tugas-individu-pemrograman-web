@@ -1,0 +1,448 @@
+
+/* =================================
+   1. RESET DAN VARIABEL
+================================= */
+
+:root {
+    --primary: #4f46e5;
+    --primary-dark: #312e81;
+    --primary-light: #eef2ff;
+    --background: #f4f6fc;
+    --surface: #ffffff;
+    --text: #172033;
+    --muted: #718096;
+    --border: #e4e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =================================
+   2. BODY
+================================= */
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background:
+        radial-gradient(circle at 10% 10%, #e0e7ff, transparent 28%),
+        radial-gradient(circle at 90% 90%, #dbeafe, transparent 25%),
+        var(--background);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 45px 20px;
+    min-height: 100vh;
+}
+
+/* =================================
+   3. KARTU UTAMA
+================================= */
+
+.card {
+    width: 100%;
+    max-width: 880px;
+    margin: auto;
+    background: var(--surface);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(31, 41, 80, .10);
+    border: 1px solid rgba(255, 255, 255, .8);
+}
+
+/* =================================
+   4. HEADER
+================================= */
+
+.card-header {
+    background: linear-gradient(125deg, #17164b, #3730a3 65%, #6366f1);
+    color: white;
+    padding: 42px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-header::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 50%;
+    right: -100px;
+    top: -170px;
+}
+
+.card-header::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, .05);
+    border-radius: 50%;
+    right: 110px;
+    bottom: -150px;
+}
+
+.header-content {
+    position: relative;
+    z-index: 1;
+}
+
+.tag-pelajaran {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, .14);
+    border: 1px solid rgba(255, 255, 255, .2);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 17px;
+}
+
+.card-header h1 {
+    font-size: clamp(26px, 5vw, 36px);
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+.card-header p {
+    color: #dbe3ff;
+    font-size: 14px;
+}
+
+.header-decoration {
+    width: 115px;
+    height: 115px;
+    flex-shrink: 0;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, .10);
+    border: 1px solid rgba(255, 255, 255, .2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(5deg);
+    position: relative;
+    z-index: 1;
+}
+
+.header-decoration span {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.header-decoration small {
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: #dbe3ff;
+}
+
+/* =================================
+   5. KONTEN
+================================= */
+
+.card-body {
+    padding: 42px 45px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.section-number {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: var(--primary-light);
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.4;
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+/* =================================
+   6. EXTERNAL CSS
+================================= */
+
+.teks-external {
+    color: #1e40af;
+    background: linear-gradient(110deg, #eff6ff, #ffffff);
+    padding: 18px 22px;
+    border-radius: 12px;
+    border-left: 5px solid #3b82f6;
+    box-shadow: 0 5px 15px rgba(59, 130, 246, .07);
+    margin-bottom: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.teks-external::before {
+    content: "🎨";
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+/* =================================
+   7. PEMBATAS
+================================= */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 38px 0;
+    color: #9ca3b4;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+/* =================================
+   8. FORMULIR
+================================= */
+
+.form-section {
+    margin-bottom: 35px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 21px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 800;
+    color: #344054;
+    letter-spacing: .4px;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: #fafbfe;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--text);
+    transition: .25s ease;
+}
+
+input::placeholder {
+    color: #a0a9b8;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, .10);
+}
+
+select {
+    cursor: pointer;
+}
+
+/* =================================
+   9. TOMBOL
+================================= */
+
+.form-grid button {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-top: 5px;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #4f46e5, #3730a3);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(79, 70, 229, .22);
+    transition: .25s ease;
+}
+
+.form-grid button span {
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+.form-grid button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 23px rgba(79, 70, 229, .30);
+}
+
+.form-grid button:active {
+    transform: translateY(0);
+}
+
+/* =================================
+   10. KOTAK TUGAS
+================================= */
+
+.task-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 23px;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #fffbeb, #fffdf7);
+    border: 1px solid #f5df9b;
+}
+
+.task-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.task-box h3 {
+    color: #a16207;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.task-box p {
+    color: #785b24;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =================================
+   11. FOOTER
+================================= */
+
+.card-footer {
+    text-align: center;
+    border-top: 1px solid var(--border);
+    padding-top: 25px;
+    margin-top: 35px;
+}
+
+.card-footer span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--primary);
+}
+
+.card-footer p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* =================================
+   12. RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .card {
+        border-radius: 16px;
+    }
+
+    .card-header {
+        padding: 30px 24px;
+    }
+
+    .card-body {
+        padding: 28px 22px;
+    }
+
+    .header-decoration {
+        width: 75px;
+        height: 75px;
+        border-radius: 18px;
+    }
+
+    .header-decoration span {
+        font-size: 23px;
+    }
+
+    .header-decoration small {
+        font-size: 6px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width,
+    .form-grid button {
+        grid-column: auto;
+    }
+
+    .section-heading h2 {
+        font-size: 16px;
+    }
+
+    .task-box {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 380px) {
+    .header-decoration {
+        display: none;
+    }
+
+    .card-header {
+        padding: 28px 22px;
+    }
+}

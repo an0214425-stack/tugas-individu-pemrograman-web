@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Metode CSS | Komunitas Baca Kampus</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- INTERNAL CSS -->
+    <style>
+        .teks-internal {
+            color: #047857;
+            font-style: italic;
+            font-weight: 600;
+            background: linear-gradient(110deg, #ecfdf5, #ffffff);
+            padding: 18px 22px;
+            border-radius: 12px;
+            border-left: 5px solid #10b981;
+            box-shadow: 0 5px 15px rgba(16, 185, 129, .07);
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .teks-internal::before {
+            content: "✨";
+            font-style: normal;
+            font-size: 21px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="card">
+
+        <header class="card-header">
+            <div class="header-content">
+                <span class="tag-pelajaran">PERTEMUAN 9 · PEMROGRAMAN WEB</span>
+                <h1>Komunitas Baca Kampus</h1>
+                <p>Demonstrasi Praktik Tiga Metode CSS Terintegrasi</p>
+            </div>
+
+            <div class="header-decoration">
+                <span>CSS</span>
+                <small>DESIGN & STYLE</small>
+            </div>
+        </header>
+
+        <div class="card-body">
+
+            <section class="demo-section">
+                <div class="section-heading">
+                    <span class="section-number">01</span>
+                    <div>
+                        <h2>Mengenal Tiga Metode CSS</h2>
+                        <p>Perhatikan perbedaan penerapan setiap metode berikut.</p>
+                    </div>
+                </div>
+
+                <!-- INLINE CSS -->
+                <p style="color: #9f1239; font-weight: 600; background: linear-gradient(110deg, #fff1f2, #ffffff); padding: 18px 22px; border-radius: 12px; border-left: 5px solid #e11d48; margin-bottom: 18px; box-shadow: 0 5px 15px rgba(225, 29, 72, .07); display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 21px;">🔥</span>
+                    Tulisan merah ini memakai Inline CSS (langsung disisipkan pada atribut style tag p).
+                </p>
+
+                <!-- INTERNAL CSS -->
+                <p class="teks-internal">
+                    Tulisan hijau italic ini memakai Internal CSS yang berada di dalam tag &lt;style&gt; head.
+                </p>
+
+                <!-- EXTERNAL CSS -->
+                <p class="teks-external">
+                    Estetika desain halaman, font, tata letak form, dan tombol dikontrol melalui External CSS yang berada di file style.css.
+                </p>
+            </section>
+
+            <div class="divider">
+                <span>FORMULIR DEMONSTRASI</span>
+            </div>
+
+            <section class="form-section">
+                <div class="section-heading">
+                    <span class="section-number">02</span>
+                    <div>
+                        <h2>Registrasi Anggota Baru</h2>
+                        <p>Lengkapi informasi berikut untuk simulasi pendaftaran.</p>
+                    </div>
+                </div>
+
+                <form class="form-grid" onsubmit="event.preventDefault(); alert('Ini hanya form demonstrasi fiktif untuk keperluan tugas. Data Anda tidak dikirim kemana-mana.');">
+
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input
+                            type="text"
+                            id="nama"
+                            placeholder="Contoh: Budi Santoso"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nim">NIM Mahasiswa</label>
+                        <input
+                            type="text"
+                            id="nim"
+                            placeholder="Contoh: 21000100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="fakultas">Pilihan Genre Buku Utama</label>
+                        <select id="fakultas" required>
+                            <option value="" disabled selected>
+                                -- Silakan Pilih Genre Favorit --
+                            </option>
+                            <option value="fiksi">Sastra & Fiksi</option>
+                            <option value="sains">Sains & Teknologi Modern</option>
+                            <option value="sejarah">Sejarah & Peradaban</option>
+                            <option value="biografi">Biografi Tokoh</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">
+                        Daftar Komunitas Sekarang
+                        <span>→</span>
+                    </button>
+
+                </form>
+            </section>
+
+            <section class="task-box">
+                <div class="task-icon">📌</div>
+                <div>
+                    <h3>Tugas Evaluasi Kelas</h3>
+                    <p>
+                        Berdasarkan demonstrasi kode di atas, jelaskan secara
+                        tertulis apa saja kelebihan dan kekurangan penggunaan
+                        <em>Inline</em>, <em>Internal</em>, dan <em>External CSS</em>.
+                        Menurut Anda, metode mana yang paling ideal digunakan
+                        untuk proyek berskala besar?
+                    </p>
+                </div>
+            </section>
+
+            <footer class="card-footer">
+                <span>KOMUNITAS BACA KAMPUS</span>
+                <p>Belajar · Membaca · Berkarya</p>
+            </footer>
+
+        </div>
+    </main>
+
+</body>
+</html>

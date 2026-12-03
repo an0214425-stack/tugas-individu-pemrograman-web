@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Agenda | BEM FIKOM UKI Paulus</title>
+    
+    <!-- Menggunakan Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Konfigurasi Tema Tailwind (sama dengan index.html) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f5fc',
+                            100: '#e3edf9',
+                            500: '#3b82f6',
+                            700: '#17365d',
+                            800: '#122b4a',
+                            900: '#0f2038',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-slate-700 bg-slate-50 antialiased selection:bg-brand-500 selection:text-white flex flex-col min-h-screen">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-lg border-b border-slate-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col sm:flex-row justify-between items-center py-4 gap-4">
+                
+                <!-- Identitas -->
+                <div class="flex items-center gap-4 hover:opacity-90 transition-opacity">
+                    <div class="p-1 bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+                        <img 
+                            src="logo-bem-fikom.png" 
+                            alt="Logo BEM FIKOM UKI Paulus" 
+                            class="w-12 h-12 sm:w-14 sm:h-14 object-contain"
+                        >
+                    </div>
+                    <div>
+                        <h1 class="text-lg sm:text-xl font-bold text-brand-700 tracking-tight leading-none mb-1">BEM FIKOM</h1>
+                        <p class="text-[10px] sm:text-xs font-semibold text-slate-500 tracking-widest uppercase">UKI Paulus Makassar</p>
+                    </div>
+                </div>
+
+                <!-- Navigasi (Aktif di Daftar Agenda) -->
+                <nav class="flex gap-1 bg-slate-100/50 p-1 rounded-full border border-slate-200/60">
+                    <a href="index.html" class="px-5 py-2 rounded-full text-slate-600 hover:text-brand-700 hover:bg-white/60 text-sm font-medium transition-all">Beranda</a>
+                    <a href="daftar.html" class="px-5 py-2 rounded-full bg-white text-brand-700 text-sm font-semibold shadow-sm border border-slate-200 transition-all">Daftar Agenda</a>
+                </nav>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE HEADING -->
+    <section class="relative bg-brand-900 pt-20 pb-20 sm:pt-28 sm:pb-28 overflow-hidden">
+        <!-- Latar Belakang Pola -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10 text-center">
+            <span class="inline-block py-1.5 px-4 rounded-full bg-brand-800 border border-brand-700 text-brand-100 text-xs font-bold tracking-widest uppercase mb-6 shadow-sm">
+                Informasi Organisasi
+            </span>
+            <h2 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-6">
+                Daftar Agenda
+            </h2>
+            <p class="max-w-2xl mx-auto text-brand-100 text-base sm:text-lg font-medium leading-relaxed opacity-90">
+                Informasi mengenai jadwal kegiatan dan agenda Badan Eksekutif Mahasiswa Fakultas Ilmu Komputer UKI Paulus Makassar.
+            </p>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-20 space-y-12 flex-grow">
+
+        <section>
+            <!-- Judul Konten -->
+            <div class="text-center sm:text-left mb-10">
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-brand-900 mb-3">Agenda Kegiatan Organisasi</h3>
+                <p class="text-slate-600 text-lg">
+                    Daftar kegiatan yang menjadi bagian dari aktivitas BEM FIKOM.
+                </p>
+            </div>
+
+            <!-- Wrapper Tabel (Responsif untuk mobile) -->
+            <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[650px]">
+                        
+                        <thead>
+                            <tr class="bg-slate-50 border-b border-slate-200">
+                                <th class="py-5 px-6 text-xs font-bold tracking-wider text-slate-500 uppercase w-20">No.</th>
+                                <th class="py-5 px-6 text-xs font-bold tracking-wider text-slate-500 uppercase">Nama Kegiatan</th>
+                                <th class="py-5 px-6 text-xs font-bold tracking-wider text-slate-500 uppercase">Hari</th>
+                                <th class="py-5 px-6 text-xs font-bold tracking-wider text-slate-500 uppercase">Tempat</th>
+                                <th class="py-5 px-6 text-xs font-bold tracking-wider text-slate-500 uppercase">Kategori</th>
+                            </tr>
+                        </thead>
+
+                        <tbody class="divide-y divide-slate-100">
+                            <!-- Baris 1 -->
+                            <tr class="hover:bg-slate-50 transition-colors group cursor-default">
+                                <td class="py-4 px-6 font-extrabold text-brand-400 text-lg">01</td>
+                                <td class="py-4 px-6 font-bold text-brand-900 group-hover:text-brand-700 transition-colors text-base">Diskusi Organisasi</td>
+                                <td class="py-4 px-6 text-slate-600 font-medium">Senin</td>
+                                <td class="py-4 px-6 text-slate-600">Aula Kampus</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold border border-blue-100">
+                                        Diskusi
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <!-- Baris 2 -->
+                            <tr class="hover:bg-slate-50 transition-colors group cursor-default">
+                                <td class="py-4 px-6 font-extrabold text-brand-400 text-lg">02</td>
+                                <td class="py-4 px-6 font-bold text-brand-900 group-hover:text-brand-700 transition-colors text-base">Rapat Bulanan Pengurus</td>
+                                <td class="py-4 px-6 text-slate-600 font-medium">Selasa</td>
+                                <td class="py-4 px-6 text-slate-600">Sekretariat BEM FIKOM</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-100">
+                                        Internal
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <!-- Baris 3 -->
+                            <tr class="hover:bg-slate-50 transition-colors group cursor-default">
+                                <td class="py-4 px-6 font-extrabold text-brand-400 text-lg">03</td>
+                                <td class="py-4 px-6 font-bold text-brand-900 group-hover:text-brand-700 transition-colors text-base">Konferensi IX</td>
+                                <td class="py-4 px-6 text-slate-600 font-medium">Rabu</td>
+                                <td class="py-4 px-6 text-slate-600">BTP</td>
+                                <td class="py-4 px-6">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-purple-50 text-purple-700 text-xs font-bold border border-purple-100">
+                                        Konferensi
+                                    </span>
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Informasi / Catatan -->
+        <section class="bg-brand-50 border-l-4 border-brand-500 p-5 sm:p-6 rounded-r-xl shadow-sm">
+            <div class="flex gap-4 items-start">
+                <div class="bg-brand-100 text-brand-600 p-2 rounded-lg flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <p class="text-slate-700 text-sm sm:text-base font-medium leading-relaxed pt-1">
+                    <span class="font-bold text-brand-900">Catatan:</span> Informasi agenda pada halaman ini merupakan contoh data kegiatan dan dapat disesuaikan dengan jadwal resmi organisasi.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-900 text-slate-300 py-12 border-t border-brand-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                
+                <div class="flex items-center gap-4 text-center md:text-left">
+                    <div>
+                        <h3 class="text-white text-lg font-bold tracking-wide">BEM FIKOM UKI Paulus</h3>
+                        <p class="text-brand-100 text-sm opacity-80">Fakultas Ilmu Komputer</p>
+                    </div>
+                </div>
+
+                <div class="text-center md:text-right">
+                    <p class="text-sm text-slate-400">
+                        &copy; 2026 BEM FIKOM UKI Paulus Makassar.
+                    </p>
+                    <p class="text-xs text-slate-500 mt-1">
+                        Hak cipta dilindungi undang-undang.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

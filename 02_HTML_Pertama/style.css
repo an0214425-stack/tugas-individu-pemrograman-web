@@ -1,0 +1,693 @@
+
+/* =================================
+   1. RESET & PENGATURAN DASAR
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --background: #08131c;
+    --surface: #101f2a;
+    --surface-light: #172a36;
+    --primary: #65e6cf;
+    --white: #f4f8f8;
+    --muted: #9aabb5;
+    --border: rgba(255, 255, 255, 0.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+/* =================================
+   2. NAVIGATION
+================================= */
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    padding: 0 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    background: rgba(8, 19, 28, 0.92);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 38px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--primary);
+}
+
+.nav-button {
+    padding: 11px 19px;
+    border: 1px solid var(--primary);
+    border-radius: 7px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--primary);
+    color: var(--background);
+}
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 670px;
+    padding: 100px 9%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: var(--primary);
+    opacity: 0.06;
+    filter: blur(120px);
+    border-radius: 50%;
+    top: 10%;
+    left: -150px;
+    pointer-events: none;
+}
+
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 15px;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: var(--primary);
+    margin-bottom: 35px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--primary);
+    box-shadow: 0 0 12px var(--primary);
+}
+
+.greeting {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-description {
+    max-width: 500px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: var(--primary);
+    color: var(--background);
+}
+
+.primary-button:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.secondary-button {
+    border: 1px solid var(--border);
+    color: var(--white);
+}
+
+.secondary-button:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.hero-footer {
+    display: flex;
+    justify-content: space-between;
+    max-width: 420px;
+    margin-top: 75px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* =================================
+   4. HERO VISUAL CARD
+================================= */
+
+.hero-visual {
+    position: relative;
+    padding: 20px;
+}
+
+.visual-card {
+    min-height: 430px;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: linear-gradient(
+        145deg,
+        #183440,
+        #101e29,
+        #0d1822
+    );
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s;
+}
+
+.visual-card:hover {
+    transform: translateY(-8px) rotate(1deg);
+}
+
+.visual-top,
+.visual-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.visual-top span:last-child {
+    color: var(--primary);
+    font-size: 22px;
+}
+
+/* FOTO HERO BERBENTUK LINGKARAN */
+
+.visual-center {
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    width: 125px;
+    height: 125px;
+    border: 1px solid var(--primary);
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 0 40px rgba(101, 230, 207, 0.2);
+    background: var(--surface);
+}
+
+.circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+    display: block;
+}
+
+.visual-center h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 35px;
+    line-height: 1.1;
+    letter-spacing: 2px;
+}
+
+.visual-center .outline {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--primary);
+}
+
+.visual-bottom {
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.floating-tag {
+    position: absolute;
+    bottom: 0;
+    right: -5px;
+    padding: 15px 20px;
+    background: var(--primary);
+    color: var(--background);
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.floating-tag span {
+    margin-right: 5px;
+}
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.section {
+    padding: 100px 9%;
+}
+
+.about {
+    background: #0c1923;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.section-number {
+    color: var(--primary);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(30px, 4vw, 43px);
+    margin-top: 15px;
+    letter-spacing: -1px;
+}
+
+.section-heading h2 span {
+    color: var(--primary);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+}
+
+.about-label {
+    color: var(--primary);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.about-label span {
+    font-size: 22px;
+    margin-right: 10px;
+}
+
+.about-text p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   6. PROFILE SECTION
+================================= */
+
+.profile {
+    background: var(--background);
+}
+
+.profile-card {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.profile-left {
+    padding: 45px;
+    background: linear-gradient(
+        145deg,
+        #173a42,
+        #10242e
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* FOTO PROFIL BERBENTUK KOTAK */
+
+.profile-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    background: var(--primary);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+    display: block;
+}
+
+.profile-caption {
+    color: var(--primary);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.profile-left h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.student-badge {
+    padding: 9px 13px;
+    border: 1px solid rgba(101, 230, 207, 0.4);
+    border-radius: 5px;
+    color: var(--primary);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.profile-right {
+    padding: 35px;
+}
+
+.profile-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 23px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-item:last-child {
+    border-bottom: none;
+}
+
+.profile-item > span {
+    color: var(--primary);
+    font-size: 12px;
+}
+
+.profile-item small {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.profile-item p {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 7px;
+}
+
+/* =================================
+   7. CLOSING SECTION
+================================= */
+
+.closing {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #102b34,
+        #0b1923
+    );
+    border-top: 1px solid var(--border);
+}
+
+.closing > span {
+    color: var(--primary);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.closing h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 6vw, 60px);
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.closing h2 span {
+    color: var(--primary);
+}
+
+.closing p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =================================
+   8. FOOTER
+================================= */
+
+.footer {
+    min-height: 100px;
+    padding: 30px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* =================================
+   9. RESPONSIVE TABLET & HP
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .hero {
+        padding: 80px 5%;
+        gap: 30px;
+    }
+
+    .section {
+        padding: 80px 5%;
+    }
+
+    .about-content {
+        gap: 35px;
+    }
+
+    .profile-left {
+        padding: 30px;
+    }
+
+    .profile-right {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        font-size: 11px;
+        padding: 9px 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 6%;
+        gap: 45px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-footer {
+        margin-top: 45px;
+    }
+
+    .hero-visual {
+        padding: 10px;
+    }
+
+    .visual-card {
+        min-height: 380px;
+    }
+
+    .visual-center {
+        min-height: 270px;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .profile-card {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-left {
+        padding: 35px;
+    }
+
+    .profile-right {
+        padding: 25px;
+    }
+
+    .closing {
+        padding: 80px 20px;
+    }
+
+    .footer {
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+    }
+}
+
+/* =================================
+   10. AKSESIBILITAS
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

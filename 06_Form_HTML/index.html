@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran | BEM FIKOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header class="hero">
+    <div class="hero-content">
+
+        <div class="hero-text">
+            <span class="label-hero">BADAN EKSEKUTIF MAHASISWA</span>
+
+            <h1>BEM FIKOM<br><span>UKI Paulus</span></h1>
+
+            <p>
+                Bergerak bersama, bertumbuh bersama,
+                dan berkarya untuk perubahan.
+            </p>
+
+            <div class="hero-line"></div>
+        </div>
+
+        <div class="hero-logo-wrapper">
+            <img
+                src="logo-bem-fikom.png"
+                alt="Logo BEM FIKOM UKI Paulus"
+                class="hero-logo"
+            >
+        </div>
+
+    </div>
+</header>
+
+
+    <main class="container">
+
+        <div class="form-heading">
+            <span class="section-label">FORMULIR PENDAFTARAN</span>
+            <h2>Jadilah Bagian dari Kegiatan Kami</h2>
+            <p>
+                Isi data diri kamu dengan benar untuk mengikuti kegiatan
+                BEM FIKOM UKI Paulus Makassar.
+            </p>
+        </div>
+
+        <form id="formPendaftaran">
+
+            <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input
+                    type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Masukkan nama lengkap kamu"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="contoh@email.com"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="kegiatan">Pilih Kegiatan</label>
+                <select id="kegiatan" name="kegiatan" required>
+                    <option value="">Pilih kegiatan yang ingin diikuti</option>
+                    <option value="Seminar Teknologi">Seminar Teknologi</option>
+                    <option value="Pelatihan Pemrograman">Pelatihan Pemrograman</option>
+                    <option value="Bakti Sosial">Bakti Sosial</option>
+                    <option value="Rapat dan Diskusi Mahasiswa">
+                        Rapat dan Diskusi Mahasiswa
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Angkatan</label>
+                <p class="field-note">Pilih tahun angkatan kamu.</p>
+
+                <div class="angkatan-options">
+                    <div class="angkatan-item">
+                        <input type="radio" id="angkatan2024"
+                            name="angkatan" value="2024" required>
+                        <label for="angkatan2024">2024</label>
+                    </div>
+
+                    <div class="angkatan-item">
+                        <input type="radio" id="angkatan2025"
+                            name="angkatan" value="2025">
+                        <label for="angkatan2025">2025</label>
+                    </div>
+
+                    <div class="angkatan-item">
+                        <input type="radio" id="angkatan2026"
+                            name="angkatan" value="2026">
+                        <label for="angkatan2026">2026</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="alasan">Alasan Mengikuti Kegiatan</label>
+                <textarea
+                    id="alasan"
+                    name="alasan"
+                    rows="4"
+                    placeholder="Ceritakan alasan kamu ingin mengikuti kegiatan ini..."
+                    required
+                ></textarea>
+            </div>
+
+            <div class="agreement">
+                <input
+                    type="checkbox"
+                    id="persetujuan"
+                    name="persetujuan"
+                    required
+                >
+                <label for="persetujuan">
+                    Saya menyatakan bahwa seluruh data yang saya isi sudah benar.
+                </label>
+            </div>
+
+            <div class="tombol">
+                <button type="submit" class="btn-kirim">
+                    Daftar Sekarang <span>→</span>
+                </button>
+
+                <button type="reset" class="btn-reset">
+                    Reset Form
+                </button>
+            </div>
+
+        </form>
+
+        <div id="pesan" role="status" aria-live="polite"></div>
+
+        <div class="form-footer">
+            <span>BERSAMA MEMBANGUN FIKOM</span>
+            <p>Terima kasih telah berpartisipasi dalam kegiatan BEM FIKOM UKI Paulus.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        &copy; 2026 BEM FIKOM UKI Paulus Makassar
+    </footer>
+
+    <script>
+        const form = document.getElementById("formPendaftaran");
+        const pesan = document.getElementById("pesan");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const nama = document.getElementById("nama").value.trim();
+            const kegiatan = document.getElementById("kegiatan").value;
+
+            pesan.textContent =
+                "Pendaftaran simulasi berhasil! Terima kasih, " +
+                nama + ", kamu telah memilih kegiatan " + kegiatan + ".";
+
+            pesan.style.display = "block";
+            pesan.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+
+        form.addEventListener("reset", function() {
+            pesan.style.display = "none";
+            pesan.textContent = "";
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#234d3d"><title>Kontak | Komunitas Baca Kampus</title><link rel="stylesheet" href="assets/style.css"></head><body>
+
+<div class="topbar"><div class="container topbar-inner"><span>Ruang kecil untuk ide-ide besar 📚</span><span>Belajar bersama · Bertumbuh bersama</span></div></div>
+<header class="navbar"><div class="container nav-inner">
+<a class="brand" href="index.html"><span class="brand-mark">✳</span><span>Komunitas Baca<small>KAMPUS · LITERASI & IDE</small></span></a>
+<nav aria-label="Navigasi utama"><ul class="nav-links">
+<li><a class="" href="index.html">Beranda</a></li><li><a class="" href="kegiatan.html">Kegiatan</a></li><li><a class="active" href="kontak.html">Kontak</a></li>
+</ul></nav><a class="nav-cta" href="kontak.html">Gabung obrolan ↗</a></div></header>
+
+<main><section class="page-hero"><div class="container"><span class="eyebrow">Mari terhubung</span><h1>Setiap obrolan<br>bisa jadi awal cerita.</h1><p>Punya rekomendasi buku, ide diskusi, atau saran untuk situs ini? Gunakan formulir latihan berikut.</p></div></section>
+<section class="section"><div class="container contact-grid"><aside class="contact-info"><span class="eyebrow">Info komunitas</span><h2>Senang mendengar idemu.</h2><p>Informasi di halaman ini hanya contoh fiktif untuk latihan HTML. Alamat email tidak mewakili organisasi sungguhan.</p>
+<div class="contact-line"><strong>EMAIL CONTOH</strong><span>komunitas@example.org</span></div><div class="contact-line"><strong>WAKTU DISKUSI (CONTOH)</strong><span>Jumat sore · 16.00–17.00</span></div><div class="contact-line"><strong>TOPIK</strong><span>Buku, belajar, dan literasi digital</span></div><img src="assets/ilustrasi.svg" alt="Ilustrasi buku terbuka" style="width:100%;max-width:180px;margin:26px auto 0;opacity:.95"></aside>
+<section class="form-card"><h2>Kirim pesan</h2><p>Isi formulir untuk melihat contoh validasi sederhana di browser.</p><form id="contactForm">
+<div class="form-row"><label for="nama">Nama</label><input id="nama" name="nama" type="text" placeholder="Tulis nama kamu" required></div>
+<div class="form-row"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="nama@example.com" required></div>
+<div class="form-row"><label for="topik">Topik pesan</label><select id="topik" name="topik" required><option value="">Pilih topik</option><option>Rekomendasi buku</option><option>Ide kegiatan</option><option>Literasi digital</option><option>Lainnya</option></select></div>
+<div class="form-row"><label for="pesan">Pesan</label><textarea id="pesan" name="pesan" placeholder="Ceritakan ide kamu..." required></textarea></div>
+<button class="btn" type="submit">Tampilkan pesan simulasi →</button><p class="form-status" id="formStatus" aria-live="polite"></p><div class="notice">Catatan: formulir ini tidak mengirim data ke server dan tidak menyimpan input. Pesan hanya ditampilkan sementara di browser.</div>
+</form></section></div></section></main>
+
+<footer class="footer"><div class="container footer-inner">
+<div><strong>Komunitas Baca Kampus ✳</strong><p>Contoh website fiktif untuk latihan HTML.</p></div>
+<div class="footer-links"><a href="index.html">Beranda</a><a href="kegiatan.html">Kegiatan</a><a href="kontak.html">Kontak</a></div>
+<p>© 2026 · Dibuat untuk belajar</p></div></footer>
+
+<script>
+const form = document.getElementById("contactForm");
+const statusText = document.getElementById("formStatus");
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
+  const nama = document.getElementById("nama").value.trim();
+  const topik = document.getElementById("topik").value;
+  statusText.textContent = "Terima kasih, " + nama + "! Pesan simulasi bertopik “" + topik + "” berhasil diperiksa di browser. Data tidak dikirim atau disimpan.";
+  form.reset();
+});
+</script>
+</body></html>

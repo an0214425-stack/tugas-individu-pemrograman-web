@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a1310">
+  <meta name="description" content="Banua Coffee — ruang nyaman untuk menikmati kopi berkualitas dan berbagi cerita.">
+  <title>Banua Coffee | Ora Et Labora</title>
+
+  <!-- Favicon Logo Banua Coffee -->
+  <link rel="icon" type="favicon/png" href="favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="container nav-inner" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Banua Coffee, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">B.</span>
+        <span class="brand-name">BANUA<span>.</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Cerita</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Lokasi</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="#menu">Lihat Menu <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">A Taste of Heritage</span>
+          <h1 id="heroTitle">Banua <span>Coffee.</span></h1>
+          <p class="hero-copy">Rasakan kehangatan autentik biji kopi pilihan dari tanah nusantara, disajikan dengan hati.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Jelajahi Rasa <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="#about">Cerita Kami</a>
+          </div>
+          <div class="hero-note"><span aria-hidden="true"></span> Kopi berkualitas, cerita yang dekat.</div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Scroll untuk menjelajah ↓</div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <img src="9.jpeg" alt="Barista menuangkan kopi dengan metode seduh" loading="lazy">
+          <div class="photo-note">
+            <strong>Dari tanah</strong>
+            <span>Untuk jiwa, dalam setiap cangkir.</span>
+          </div>
+        </div>
+        <div class="about-copy reveal">
+          <span class="eyebrow">Filosofi Kami</span>
+          <h2>Warisan di setiap <em>cangkir.</em></h2>
+          <p class="lead">“Banua” adalah rumah. Kami ingin setiap sesapan kopi membawa Anda kembali ke rasa nyaman seperti di rumah sendiri.</p>
+          <p>Kami bekerja sama langsung dengan petani lokal untuk memastikan setiap biji kopi dipanen secara etis dan disangrai sempurna, sehingga karakter uniknya dapat dinikmati dengan maksimal.</p>
+          <p>Lebih dari sekadar kafe, Banua Coffee adalah ruang komunitas tempat cerita dibagikan, ide tumbuh, dan koneksi tercipta.</p>
+          <div class="about-signature"><span class="signature-line"></span><span>Hangat, jujur, dan bersahaja.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="values" aria-label="Nilai Banua Coffee">
+      <div class="container values-grid">
+        <div class="value-item">
+          <span class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-4.5 7-11V5l-7-3-7 3v5c0 6.5 7 11 7 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div><strong>Bahan Pilihan</strong><small>Rasa yang dijaga dengan cermat</small></div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/></svg></span>
+          <div><strong>Dukung Lokal</strong><small>Menghargai hasil bumi nusantara</small></div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <div><strong>Ruang Bersama</strong><small>Tempat cerita dan ide bertemu</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Racikan Istimewa Barista Kami</span>
+          <h2>Signature Menu</h2>
+          <p>Temukan teman yang pas untuk jeda dan cerita hari ini.</p>
+        </div>
+
+        <div class="menu-tools reveal">
+          <span class="menu-count" id="menuCount" aria-live="polite">5 pilihan untuk dinikmati</span>
+          <label class="menu-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+            <input class="menu-search" id="menuSearch" type="search" placeholder="Cari menu..." aria-label="Cari menu berdasarkan nama">
+          </label>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card reveal" data-name="es kopi gula banua" data-category="coffee">
+            <div class="menu-img">
+              <img src="7.jpeg" alt="Es kopi susu dalam gelas" loading="lazy">
+              <span class="menu-tag">Favorit</span>
+            </div>
+            <div class="menu-body">
+              <h3>Es Kopi Gula Banua</h3>
+              <p>Perpaduan espresso arabika, susu segar, dan gula aren premium asli.</p>
+              <div class="menu-bottom">
+                <div><span class="price-label">Harga</span><span class="price">Rp 28.000</span></div>
+                <a class="btn btn-primary order-btn" href="https://wa.me/628983291989?text=Halo%20Banua%20Coffee%2C%20saya%20mau%20pesan%20Es%20Kopi%20Gula%20Banua%20(Rp%2028.000)." target="_blank" rel="noopener noreferrer">Pesan <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-name="v60 single origin" data-category="coffee">
+            <div class="menu-img">
+              <img src="4.jpeg" alt="Kopi hasil seduhan manual" loading="lazy">
+              <span class="menu-tag">Brew</span>
+            </div>
+            <div class="menu-body">
+              <h3>Cold Brew</h3>
+              <p>Pilihan biji kopi Flores, Java, atau Sumatra yang diseduh manual untuk menonjolkan karakter rasa.</p>
+              <div class="menu-bottom">
+                <div><span class="price-label">Harga</span><span class="price">Rp 35.000</span></div>
+                <a class="btn btn-primary order-btn" href="https://wa.me/628983291989?text=Halo%20Banua%20Coffee%2C%20saya%20mau%20pesan%20V60%20Single%20Origin%20(Rp%2035.000)." target="_blank" rel="noopener noreferrer">Pesan <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-name="Ice Cream Vanilla" data-category="snack">
+            <div class="menu-img">
+              <img src="icv.png" alt="Ice Cream Vanilla" loading="lazy">
+              <span class="menu-tag">Dessert & Ice Cream</span>
+            </div>
+            <div class="menu-body">
+              <h3>Ice Cream Vanilla</h3>
+              <p>Ice Cream Vanilla yang lembut & creamy, memiliki rasa manis yang pas dengan aroma vanillanya yang khas.</p>
+              <div class="menu-bottom">
+                <div><span class="price-label">Harga</span><span class="price">Rp 20.000</span></div>
+                <a class="btn btn-primary order-btn" href="https://wa.me/628983291989?text=Halo%20Banua%20Coffee%2C%20saya%20mau%20pesan%20Pisang%20Aroma%20Signature%20(Rp%2020.000)." target="_blank" rel="noopener noreferrer">Pesan <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+<article class="menu-card reveal" data-name="Cappuccino" data-category="coffee">
+  <div class="menu-img">
+    <img src="cp.png" alt="Cappuccino" loading="lazy">
+    <span class="menu-tag">Coffee</span>
+  </div>
+
+  <div class="menu-body">
+    <h3>Cappuccino</h3>
+    <p>Perpaduan espresso dengan susu steamed dan foam lembut yang creamy.</p>
+
+    <div class="menu-bottom">
+      <div>
+        <span class="price-label">Harga</span>
+        <span class="price">Rp 25.000</span>
+      </div>
+
+      <a class="btn btn-primary order-btn"
+         href="https://wa.me/628983291989?text=Halo%20Banua%20Coffee%2C%20saya%20mau%20pesan%20Cappuccino%20(Rp%2025.000)."
+         target="_blank"
+         rel="noopener noreferrer">
+        Pesan <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</article>
+
+<article class="menu-card reveal" data-name="Matcha Latte" data-category="non-coffee">
+  <div class="menu-img">
+    <img src="ml.png" alt="Matcha Latte" loading="lazy">
+    <span class="menu-tag">Non Coffee</span>
+  </div>
+
+  <div class="menu-body">
+    <h3>Matcha Latte</h3>
+    <p>Matcha lembut dengan susu creamy, cocok untuk teman santai.</p>
+
+    <div class="menu-bottom">
+      <div>
+        <span class="price-label">Harga</span>
+        <span class="price">Rp 27.000</span>
+      </div>
+
+      <a class="btn btn-primary order-btn"
+         href="https://wa.me/628983291989?text=Halo%20Banua%20Coffee%2C%20saya%20mau%20pesan%20Matcha%20Latte%20(Rp%2027.000)."
+         target="_blank"
+         rel="noopener noreferrer">
+        Pesan <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</article>
+
+
+        </div>
+        <p class="empty-menu" id="emptyMenu">Menu yang kamu cari belum ditemukan. Coba kata kunci lain, ya.</p>
+        <p class="menu-footnote">Harga dan ketersediaan dapat dikonfirmasi langsung melalui WhatsApp.</p>
+      <div class="qr-menu reveal">
+  <span class="eyebrow">Menu Lengkap</span>
+  <h3>Scan untuk melihat menu kami</h3>
+  <p>Scan QR Code di bawah untuk melihat menu lengkap Banua Coffee.</p>
+  <img src="qr-menu.jpg" alt="QR Code Menu Banua Coffee">
+</div>
+    </section>
+
+    <section class="section visit-section" id="contact">
+      <div class="container visit-grid">
+        <div class="visit-copy reveal">
+          <span class="eyebrow">Mampir, yuk</span>
+          <h2>Temukan ruang nyamanmu.</h2>
+          <p>Datang untuk menikmati kopi, berbagi cerita, atau sekadar mengambil jeda dari ramainya hari.</p>
+          <a class="btn btn-light" href="https://wa.me/628983291989?text=Halo%20Banua%20Coffee%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener noreferrer">Hubungi Kami <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="visit-card reveal">
+          <div class="contact-row">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <div><strong>Kunjungi Kami</strong><p>Jl. Biring Romang Lorong 6 No.12, Kapasa, Kec. Tamalanrea, Kota Makassar, Sulawesi Selatan 90235</p></div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><strong>Jam Buka</strong><p>Setiap hari, pukul 15.00–23.00</p></div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"/><path d="M8 10h8M8 14h5"/></svg></span>
+            <div><strong>WhatsApp</strong><a href="https://wa.me/628983291989" target="_blank" rel="noopener noreferrer">+62 898-3291-989</a></div>
+          </div>
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/frDjrFpLGRCL1fW36" target="_blank" rel="noopener noreferrer">📍 Petunjuk Arah Google Maps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">B.</span><span class="brand-name">BANUA<span>.</span></span></a>
+          <p>Ruang nyaman untuk menikmati kopi berkualitas dan berbagi cerita. A Taste of Heritage.</p>
+        </div>
+        <div>
+          <h2 class="footer-title">Navigasi</h2>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Cerita Kami</a></li>
+            <li><a href="#menu">Signature Menu</a></li>
+            <li><a href="#contact">Lokasi & Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Ikuti Kami</h2>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/banuacoffee_/" target="_blank" rel="noopener noreferrer">Instagram · @banuacoffee_ ↗</a></li>
+            <li><a href="https://www.tiktok.com/@banuacoffee" target="_blank" rel="noopener noreferrer">TikTok · @banuacoffee ↗</a></li>
+            <li><a href="https://wa.me/628983291989" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Banua Coffee Roasters. Crafted by Kelompok 3.</span>
+        <span>Ora Et Labora · Dibuat dengan sepenuh hati.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    function closeNav() {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Buka menu navigasi');
+      document.body.classList.remove('menu-open');
+    }
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+      document.body.classList.toggle('menu-open', isOpen);
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeNav));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closeNav();
+    });
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 700) closeNav();
+    });
+
+    // Header shadow and back-to-top button
+    const header = document.querySelector('.site-header');
+    const backTop = document.getElementById('backTop');
+    function updateScrollUI() {
+      header.classList.toggle('scrolled', window.scrollY > 20);
+      backTop.classList.toggle('visible', window.scrollY > 450);
+    }
+    window.addEventListener('scroll', updateScrollUI, { passive: true });
+    updateScrollUI();
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Search/filter menu cards
+    const menuSearch = document.getElementById('menuSearch');
+    const menuCards = [...document.querySelectorAll('.menu-card')];
+    const menuCount = document.getElementById('menuCount');
+    const emptyMenu = document.getElementById('emptyMenu');
+
+    menuSearch.addEventListener('input', () => {
+      const query = menuSearch.value.trim().toLocaleLowerCase('id');
+      let visibleCount = 0;
+      menuCards.forEach(card => {
+        const matches = card.dataset.name.toLocaleLowerCase('id').includes(query) ||
+          card.textContent.toLocaleLowerCase('id').includes(query);
+        card.hidden = !matches;
+        if (matches) visibleCount++;
+      });
+      menuCount.textContent = `${visibleCount} menu ${visibleCount === 1 ? 'ditemukan' : 'ditemukan'}`;
+      emptyMenu.style.display = visibleCount ? 'none' : 'block';
+    });
+
+    // Reveal animations; fall back gracefully if IntersectionObserver is unavailable.
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach((item, index) => {
+        // Gentle stagger makes groups feel intentional without delaying the whole page.
+        if (item.classList.contains('menu-card')) item.style.transitionDelay = `${(index % 3) * 85}ms`;
+        revealObserver.observe(item);
+      });
+    } else {
+      revealItems.forEach(item => item.classList.add('is-visible'));
+    }
+
+    // Keep the copyright year current.
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
